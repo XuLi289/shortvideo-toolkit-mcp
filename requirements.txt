@@ -1,0 +1,15 @@
+# Core MCP Server, CLI, TikTok Downloader, and Rule-Based Clip Washer use Python stdlib only!
+# Install optional dependencies below only for the extra features you need:
+
+# Optional: 4x4 contact-sheet previews & AI visual clip washing
+# pillow>=10.0.0
+
+# Optional: fallback downloader for non-TikTok or rate-limited URLs
+# yt-dlp>=2024.10.0
+
+# Optional: single-video AI alpha matting & multi-background replacement
+# pillow>=10.0.0
+# numpy>=1.24.0
+# opencv-python-headless>=4.8.0
+# rembg>=2.0.50
+# onnxruntime>=1.16.0

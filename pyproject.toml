@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shortvideo-toolkit-mcp"
+version = "1.0.0"
+description = "All-in-one short-video Agent Skill & zero-SDK Stdio MCP Server: watermark-free TikTok downloader, batch clip washer, and AI video alpha matting."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+sheet = ["pillow>=10.0.0"]
+ytdlp = ["yt-dlp>=2024.10.0"]
+matting = [
+    "pillow>=10.0.0",
+    "numpy>=1.24.0",
+    "opencv-python-headless>=4.8.0",
+    "rembg>=2.0.50",
+    "onnxruntime>=1.16.0",
+]
+all = [
+    "pillow>=10.0.0",
+    "yt-dlp>=2024.10.0",
+    "numpy>=1.24.0",
+    "opencv-python-headless>=4.8.0",
+    "rembg>=2.0.50",
+    "onnxruntime>=1.16.0",
+]
+
+[project.scripts]
+shortvideo-toolkit = "cli:main"
+shortvideo-toolkit-mcp = "mcp_server:main"
